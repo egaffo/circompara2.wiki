@@ -1,3 +1,4 @@
+In this section you will learn how to run CirComPara2 with a minimal real RNA-seq dataset.  
 To run this example you will need a Linux platform with the Docker engine installed.
 
 ## 1. Get test input data
