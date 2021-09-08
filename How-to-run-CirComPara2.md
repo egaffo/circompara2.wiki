@@ -65,14 +65,3 @@ docker run -u `id -u` --rm -it -v $(pwd)/../reads:/reads -v $(pwd)/../annotation
 Mind the path of the volumes mounted on the Docker instance must comply with the paths in the project files.  
 The parameters to mount volumes in the Docker container are '-v' followed by local_path:docker_container_path. Only absolute paths are allowed.  
 The running time should be ~44 seconds and will have a peak memory usage of ~5 GB.
-
-## 6. Check results
-
-### CircRNA expression
-TODO
-### Backsplice linearly spliced read counts
-TODO
-### Gene expression and input files for tximport
-TODO
-### Summary of read processing statistics
-TODO
