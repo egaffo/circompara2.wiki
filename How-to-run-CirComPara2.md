@@ -60,7 +60,7 @@ Now, we will run CirComPara2 through the Docker container using 4 parallel tasks
 Mind that 16 cores will be used, in total (max 4 cores per parallel task).   
 If your system has different N cores, be sure that CPUS*m <= N, where 'm' is the number of parallel tasks specified with the '-j' option.  
 ```bash
-docker run -u `id -u` --rm -it -v $(pwd)/../reads:/reads -v $(pwd)/../annotation:/annotation -v $(pwd)/../reads:/reads -v $(pwd):/data egaffo/circompara2:v0.1.2.1 '-j4'
+docker run -u `id -u` --rm -it -v $(pwd)/../reads:/reads -v $(pwd)/../annotation:/annotation -v $(pwd):/data egaffo/circompara2:v0.1.2.1 '-j4'
 ```
 Mind the path of the volumes mounted on the Docker instance must comply with the paths in the project files.  
 The parameters to mount volumes in the Docker container are '-v' followed by local_path:docker_container_path. Only absolute paths are allowed.  
