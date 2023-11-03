@@ -71,7 +71,7 @@ The running time should be ~44 seconds and will have a peak memory usage of ~5 G
 To use the make_indexes util script through the Docker container you'll have to change the entrypoint like in the following command example:
 
 ```bash
-docker run -u `id -u`:`id -g` -w /yourGenomeFastaDir -v /yourGenomeFastaDir:/yourGenomeFastaDir --entrypoint=/circompara2/src/utils/bash/make_indexes egaffo/circompara2:v0.1.2.1 GENOME=/yourGenomeFastaDir/genome.fa.gz ANNOTATION=/yourGenomeFastaDir/yourAnno.gtf
+docker run -u `id -u`:`id -g` -w /yourGenomeFastaDir -v /yourGenomeFastaDir:/yourGenomeFastaDir --entrypoint=/circompara2/src/utils/bash/make_indexes egaffo/circompara2:v0.1.2.1 GENOME=/yourGenomeFastaDir/genome.fa ANNOTATION=/yourGenomeFastaDir/yourAnno.gtf
 ```
 
 For more options append `-h` to the command with no further arguments.  
