@@ -65,3 +65,14 @@ docker run -u `id -u` --rm -it -v $(pwd)/../reads:/reads -v $(pwd)/../annotation
 Mind the path of the volumes mounted on the Docker instance must comply with the paths in the project files.  
 The parameters to mount volumes in the Docker container are '-v' followed by local_path:docker_container_path. Only absolute paths are allowed.  
 The running time should be ~44 seconds and will have a peak memory usage of ~5 GB.
+
+### 5.1 Make index files with the CirComPara2 util script 
+
+To use the make_indexes util script through the Docker container you'll have to change the entrypoint like in the following command example:
+
+```bash
+docker run -u `id -u`:`id -g` -w /yourGenomeFastaDir -v /yourGenomeFastaDir:/yourGenomeFastaDir --entrypoint=/circompara2/src/utils/bash/make_indexes egaffo/circompara2:v0.1.2.1 GENOME=/yourGenomeFastaDir/genome.fa.gz ANNOTATION=/yourGenomeFastaDir/yourAnno.gtf
+```
+
+For more options append `-h` to the command with no further arguments.  
+Mind that gene annotations must be in uncompressed GTF.  
